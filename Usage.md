@@ -7,6 +7,9 @@ Install
 5. Change color scheme to `Mlog`
 6. Done
 
+Usage
+=
+
 ### Personal Bussiness domain ###
 
 | Snippet | Aim                                              | Hot word  | Hot key | Default content                 |
