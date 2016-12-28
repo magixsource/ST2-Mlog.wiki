@@ -12,6 +12,8 @@ Usage
 
 ### Personal Bussiness domain ###
 
+![dev-works](/images/devworks.gif)
+
 | Snippet | Aim                                              | Hot word  | Hot key | Default content                 |
 |---------|--------------------------------------------------|-----------|---------|---------------------------------|
 | TODO    | mark this item should to do as soon as possiable | td,TODO   |         | ** TODO,what do to ?            |
@@ -29,6 +31,8 @@ Usage
 | Refused | mark this BUG has refused by developer   | rf,Refused |         | /* bug number */,Refused /* your commit */ |
 
 ### Warning level domain ###
+
+![dev-works](/images/devlogs.gif)
 
 | Snippet    | Aim                                          | Hot word      | Hot key | Default content |
 |------------|----------------------------------------------|---------------|---------|-----------------|
