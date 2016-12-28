@@ -12,7 +12,7 @@ Usage
 
 ### Personal Bussiness domain ###
 
-![dev-works](/images/devworks.gif)
+![dev-works](images/devworks.gif)
 
 | Snippet | Aim                                              | Hot word  | Hot key | Default content                 |
 |---------|--------------------------------------------------|-----------|---------|---------------------------------|
@@ -32,7 +32,7 @@ Usage
 
 ### Warning level domain ###
 
-![dev-works](/images/devlogs.gif)
+![dev-works](images/devlogs.gif)
 
 | Snippet    | Aim                                          | Hot word      | Hot key | Default content |
 |------------|----------------------------------------------|---------------|---------|-----------------|
